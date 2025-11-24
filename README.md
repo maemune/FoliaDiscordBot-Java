@@ -1,2 +1,1 @@
 # FoliaDiscordBot-Java
-# FoliaDiscordBot-Java
